@@ -73,7 +73,7 @@ Place Fusion `.f3d` / `.dxf` files in `enclosure/`.
 | # | Component | Value / Part | Notes |
 |---|---|---|---|
 | 1 | ESP32 dev board | — | Main MCU |
-| 2 | OLED display | 1.3″ I2C (SH1106) | Replaces 16×2 LCD |
+| 2 | OLED display | 0.96″ I2C (SSD1306) | Replaces 16×2 LCD |
 | 3 | Matrix keypad | 4×4 | — |
 | 4 | Solenoid lock | ~12.6 Ω coil | Pull-in at 9 V, ~0.7 A |
 | 5 | MOSFET | IRLZ44N | Solenoid driver |
