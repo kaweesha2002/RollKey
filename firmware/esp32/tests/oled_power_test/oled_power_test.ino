@@ -6,7 +6,7 @@
 #include <Preferences.h>
 #include <esp_system.h>
 
-#define OLED_SH1106  1        // 1 = SH1106 (most 1.3 inch), 0 = SSD1306 (0.96 inch)
+#define OLED_SH1106  0        // 0 = SSD1306 (0.96 inch, used here), 1 = SH1106 (1.3 inch)
 #define OLED_FLIP     1       // 1 = screen mounted upside down (rotate 180), 0 = normal
 #define OLED_ROTATION (OLED_FLIP ? U8G2_R2 : U8G2_R0)
 #define FIRE_LOCK    0        // 1 = also pulse the lock (GPIO4) for 1 s every 8 s

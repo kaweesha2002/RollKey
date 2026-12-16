@@ -16,7 +16,7 @@
 #include <U8g2lib.h>
 #include <Keypad.h>
 
-#define OLED_SH1106   1
+#define OLED_SH1106   0       // 0 = SSD1306 (0.96 inch, used here), 1 = SH1106 (1.3 inch)
 #define OLED_FLIP     1
 #define OLED_ROTATION (OLED_FLIP ? U8G2_R2 : U8G2_R0)
 #if OLED_SH1106

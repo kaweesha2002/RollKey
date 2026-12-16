@@ -5,6 +5,29 @@ A keypad lock whose access code changes after every use. The **ESP32** lock show
 
 > **Status (Nov 2026):** firmware, app and push alerts are complete and **verified on the real hardware** (full checklist in [firmware/esp32/README.md](firmware/esp32/README.md)).
 
+<p align="center">
+  <img src="docs/images/product_1.jpg" alt="RollKey lock" width="600">
+</p>
+
+<p align="center">
+  🌐 <b><a href="https://rollkey.netlify.app">Visit the RollKey website</a></b>
+</p>
+
+| Website | Get the app (v2.1) |
+| :---: | :---: |
+| <img src="docs/images/website_qr.png" alt="Website QR code" width="160"> | <img src="dist/RollKey-v2.1-QR.png" alt="App download QR code" width="160"> |
+| [Open the website](https://rollkey.netlify.app) | Scan to download the RollKey Android app |
+
+### 🎬 Demo
+
+<p align="center">
+  <a href="https://youtu.be/VIDEO_ID">
+    <img src="docs/images/demo_thumbnail.jpg" alt="RollKey demo video – click to play" width="600">
+  </a><br>
+  <em>Click to watch the demo on YouTube</em>
+</p>
+
+
 ---
 
 ## How it works
@@ -84,6 +107,12 @@ To move to a new network later, run **Set up Wi-Fi** again. A wipe keeps the Wi-
 
 Package `com.rollkey.rollinglock`, Kotlin + Jetpack Compose. Details: [app/android/README.md](app/android/README.md).
 
+### Screenshots
+
+| Current code | Lock Wi-Fi setup | Push alerts |
+| :---: | :---: | :---: |
+| <img src="docs/images/app_code.png" alt="Code screen" width="220"> | <img src="docs/images/app_wifi.png" alt="Wi-Fi setup screen" width="220"> | <img src="docs/images/app_alerts.png" alt="Alerts screen" width="220"> |
+
 ---
 
 ## Security features
@@ -122,9 +151,31 @@ Package `com.rollkey.rollinglock`, Kotlin + Jetpack Compose. Details: [app/andro
 | Buzzer | 18 |
 | Solenoid MOSFET gate | 4 |
 
-Schematic, wiring table (wire gauges and currents) and BOM: [hardware/README.md](hardware/README.md).
+### Schematic and PCB (KiCad)
+
+<p align="center">
+  <img src="hardware/schematics/rollkey_kicad_schematic.png" alt="KiCad schematic" width="800"><br>
+  <em>Full schematic, drawn in KiCad.</em>
+</p>
+
+<p align="center">
+  <img src="hardware/pcb/rollkey_pcb_3d.png" alt="KiCad PCB design" width="600"><br>
+  <em>PCB design in KiCad.</em>
+</p>
+
+KiCad project files (schematic and PCB): [hardware/pcb/kicad/](hardware/pcb/kicad/)
+
+Wiring table (wire gauges and currents) and BOM: [hardware/README.md](hardware/README.md).
 
 > **Never power the ESP32 from USB and VIN at the same time.** Disconnect VIN (or switch the adapter off) before plugging in USB.
+
+---
+
+## Final product
+
+| | | |
+| :---: | :---: | :---: |
+| <img src="docs/images/product_1.jpg" alt="RollKey front" width="260"> | <img src="docs/images/product_2.jpg" alt="RollKey in use" width="260"> | <img src="docs/images/product_3.jpg" alt="RollKey internals" width="260"> |
 
 ---
 
@@ -179,8 +230,14 @@ rollinglock/
 ├── app/
 │   ├── android/                              ← RollKey app (Android Studio project)
 │   └── archive/android_v1/                   ← earlier app sources
-├── hardware/                                 ← schematics (+ revisions), wiring table, photos
-├── docs/system_flowchart.md                  ← flowcharts: lock state machine, wipe, alert sender
+├── hardware/
+│   ├── schematics/                           ← KiCad schematic image (+ earlier revisions)
+│   ├── pcb/kicad/                            ← KiCad project files (schematic + PCB)
+│   └── photos/                               ← hardware photos
+├── docs/
+│   ├── images/                               ← product photos, app screenshots, website QR, demo thumbnail
+│   └── system_flowchart.md                   ← flowcharts: lock state machine, wipe, alert sender
+├── dist/                                     ← app download QR codes
 ├── secrets/                                  ← service account key (git-ignored, local only)
 └── README.md
 ```
@@ -193,7 +250,7 @@ Git-ignored and local only: `secrets/`, `secrets.h`, `google-services.json`, `lo
 
 ## Team
 
-Built by a team of undergrduates for EE 356 course project, University of Peradeniya
+Built by a team of undergraduates for EE 356 course project, University of Peradeniya
 
 ## License
 

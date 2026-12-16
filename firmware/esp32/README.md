@@ -23,7 +23,7 @@ Each sketch lives in a folder with the same name (the Arduino IDE requires this)
 
 | Peripheral | GPIO |
 | :--- | :--- |
-| OLED (I2C, SH1106 1.3″) | SDA 21, SCL 22 (powered from 3V3) |
+| OLED (I2C, SSD1306 0.96″; `OLED_SH1106 0`) | SDA 21, SCL 22 (powered from 3V3) |
 | Keypad 4×4 rows 1-4 | 16, 32, 33, 25 (connector plugged in reversed) |
 | Keypad 4×4 columns 1-4 | 26, 27, 14, 13 |
 | Red LED / Green LED | 23 / 19 (220 Ω each) |

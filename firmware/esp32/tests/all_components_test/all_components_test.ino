@@ -20,7 +20,7 @@
 #include <Wire.h>
 #include <U8g2lib.h>
 
-#define OLED_SH1106   1       // 1 = SH1106 (1.3 inch), 0 = SSD1306
+#define OLED_SH1106   0       // 0 = SSD1306 (0.96 inch, used here), 1 = SH1106 (1.3 inch)
 #define OLED_FLIP     1       // 1 = screen mounted upside down (rotate 180), 0 = normal
 #define OLED_ROTATION (OLED_FLIP ? U8G2_R2 : U8G2_R0)
 #define SDA_PIN       21
