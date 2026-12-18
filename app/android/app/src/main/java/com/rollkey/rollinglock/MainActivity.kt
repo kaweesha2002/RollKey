@@ -12,10 +12,14 @@ import android.os.SystemClock
 import android.provider.Settings
 import android.view.WindowManager
 import android.widget.Toast
+import androidx.activity.SystemBarStyle
 import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.enableEdgeToEdge
+import androidx.annotation.DrawableRes
 import androidx.activity.compose.setContent
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.background
+import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -37,13 +41,14 @@ import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.CircularProgressIndicator
+import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.OutlinedTextFieldDefaults
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
-import androidx.compose.material3.darkColorScheme
+import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.collectAsState
@@ -55,7 +60,10 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.Shape
+import androidx.compose.ui.graphics.toArgb
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.KeyboardType
@@ -71,18 +79,23 @@ import java.text.SimpleDateFormat
 import java.util.Date
 import java.util.Locale
 
-private val Bg      = Color(0xFF0B1220)
-private val Card    = Color(0xFF131C2E)
-private val Accent  = Color(0xFF4F9DFF)
-private val Good    = Color(0xFF3DDC97)
-private val Warn    = Color(0xFFFFC857)
-private val Bad     = Color(0xFFFF6B6B)
-private val Muted   = Color(0xFF8A97AD)
-private val TextHi  = Color(0xFFEAF0FA)
+private val Bg      = Brand.Paper
+private val Card    = Brand.Surface
+private val Accent  = Brand.Teal
+private val Good    = Brand.Good
+private val Warn    = Brand.Warn
+private val Bad     = Brand.Bad
+private val Muted   = Brand.Body
+private val TextHi  = Brand.Ink
+private val CardShape = RoundedCornerShape(24.dp)
 
-// true = no screenshots / hidden in the recent-apps view. Set to false while testing
-// if you want to take screenshots of the app.
-private const val BLOCK_SCREENSHOTS = true
+/** White card with a soft border, used for every section. */
+private fun Modifier.card(shape: Shape = CardShape) =
+    clip(shape).background(Card).border(1.dp, Brand.Panel, shape)
+
+// false = screenshots and screen recording are allowed and the app shows in the
+// recent-apps view. Set to true to block them (hides the lock code from capture).
+private const val BLOCK_SCREENSHOTS = false
 
 // The app locks again after being in the background longer than this.
 private const val AUTO_LOCK_MS = 30_000L
@@ -94,6 +107,11 @@ class MainActivity : FragmentActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        // Light status/navigation bars with dark icons, matching the paper background.
+        enableEdgeToEdge(
+            statusBarStyle = SystemBarStyle.light(Brand.Paper.toArgb(), Brand.Paper.toArgb()),
+            navigationBarStyle = SystemBarStyle.light(Brand.Paper.toArgb(), Brand.Paper.toArgb())
+        )
         if (BLOCK_SCREENSHOTS) {
             window.setFlags(
                 WindowManager.LayoutParams.FLAG_SECURE,
@@ -106,7 +124,16 @@ class MainActivity : FragmentActivity() {
 
         ble = LockBle(applicationContext)
         setContent {
-            MaterialTheme(colorScheme = darkColorScheme(primary = Accent, background = Bg)) {
+            MaterialTheme(
+                colorScheme = lightColorScheme(
+                    primary = Brand.Teal,
+                    onPrimary = Color.White,
+                    background = Brand.Paper,
+                    surface = Brand.Surface,
+                    onSurface = Brand.Ink,
+                    outline = Brand.Panel
+                )
+            ) {
                 AppRoot(ble)
             }
         }
@@ -305,19 +332,22 @@ fun LockScreen(
         horizontalAlignment = Alignment.CenterHorizontally
     ) {
         Spacer(Modifier.height(8.dp))
-        Text("ROLLKEY", color = Accent, fontSize = 14.sp, fontWeight = FontWeight.SemiBold, letterSpacing = 4.sp)
+        Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+            BrandHeader()
+        }
         Spacer(Modifier.height(20.dp))
 
-        // Status pill
+        // Bluetooth status pill
         Row(
             modifier = Modifier
-                .clip(RoundedCornerShape(50))
-                .background(Card)
-                .padding(horizontal = 16.dp, vertical = 8.dp),
+                .card(RoundedCornerShape(50))
+                .padding(start = 6.dp, end = 16.dp, top = 6.dp, bottom = 6.dp),
             verticalAlignment = Alignment.CenterVertically
         ) {
-            Box(Modifier.size(10.dp).clip(CircleShape).background(statusColor))
+            IconTile(R.drawable.ic_bluetooth, size = 28.dp)
             Spacer(Modifier.size(10.dp))
+            Box(Modifier.size(8.dp).clip(CircleShape).background(statusColor))
+            Spacer(Modifier.size(8.dp))
             Text(statusText, color = TextHi, fontSize = 14.sp)
         }
 
@@ -328,29 +358,45 @@ fun LockScreen(
 
         Spacer(Modifier.height(24.dp))
 
-        // Code card
+        // Code card, drawn like the keypad's display
         Column(
             modifier = Modifier
                 .fillMaxWidth()
                 .clip(RoundedCornerShape(28.dp))
-                .background(Card)
-                .padding(vertical = 28.dp, horizontal = 16.dp),
+                .background(Brand.Device)
+                .padding(vertical = 22.dp, horizontal = 18.dp),
             horizontalAlignment = Alignment.CenterHorizontally
         ) {
-            Text("NEXT CODE", color = Muted, fontSize = 12.sp, letterSpacing = 3.sp)
+            Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+                IconTile(R.drawable.ic_rolling, size = 28.dp, tint = Brand.OledText, bg = Brand.Key)
+                Spacer(Modifier.width(10.dp))
+                Text(
+                    "NEXT CODE",
+                    color = Color.White.copy(alpha = 0.8f),
+                    fontSize = 12.sp,
+                    fontWeight = FontWeight.SemiBold,
+                    letterSpacing = 3.sp,
+                    modifier = Modifier.weight(1f)
+                )
+                // Status LEDs, like the two on the keypad
+                Box(Modifier.size(9.dp).clip(CircleShape).background(if (connected) Brand.LedRedOff else Color(0xFFEF4444)))
+                Spacer(Modifier.width(8.dp))
+                Box(Modifier.size(9.dp).clip(CircleShape).background(if (connected) Brand.LedGreen else Color(0xFF1F4D33)))
+            }
             Spacer(Modifier.height(18.dp))
             Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
                 digits.forEach { ch ->
                     Box(
                         modifier = Modifier
                             .size(width = 62.dp, height = 84.dp)
-                            .clip(RoundedCornerShape(16.dp))
-                            .background(Bg),
+                            .clip(RoundedCornerShape(14.dp))
+                            .background(Brand.Oled)
+                            .border(1.dp, Brand.Key, RoundedCornerShape(14.dp)),
                         contentAlignment = Alignment.Center
                     ) {
                         Text(
                             ch.toString(),
-                            color = if (hasCode) Accent else Muted,
+                            color = if (hasCode) Brand.OledText else Brand.OledText.copy(alpha = 0.3f),
                             fontSize = 44.sp,
                             fontWeight = FontWeight.Bold,
                             fontFamily = FontFamily.Monospace
@@ -360,8 +406,8 @@ fun LockScreen(
             }
             Spacer(Modifier.height(14.dp))
             Text(
-                if (ui.updatedAt != null) "Updated ${ui.updatedAt}" else "Tap Scan & connect to view the code",
-                color = Muted,
+                if (ui.updatedAt != null) "Updated ${ui.updatedAt}" else "Tap Connect to view the code",
+                color = Color.White.copy(alpha = 0.6f),
                 fontSize = 13.sp
             )
         }
@@ -384,13 +430,13 @@ fun LockScreen(
                 onClick = { if (busy || connected) ble.stop() else begin() },
                 modifier = Modifier.weight(1f).height(54.dp),
                 shape = RoundedCornerShape(16.dp),
-                colors = ButtonDefaults.buttonColors(containerColor = Accent, contentColor = Bg)
+                colors = ButtonDefaults.buttonColors(containerColor = Accent, contentColor = Color.White)
             ) {
                 Text(
                     when {
                         busy      -> "Cancel"
                         connected -> "Disconnect"
-                        else      -> "Scan & connect"
+                        else      -> "Connect"
                     },
                     fontWeight = FontWeight.SemiBold
                 )
@@ -416,14 +462,17 @@ fun LockScreen(
         Spacer(Modifier.height(8.dp))
         Row(modifier = Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceEvenly) {
             TextButton(onClick = onLockNow) {
-                Text("Lock app", color = Warn, fontSize = 14.sp, fontWeight = FontWeight.Medium)
+                SmallIcon(R.drawable.ic_lock)
+                Text("Lock app", color = Accent, fontSize = 14.sp, fontWeight = FontWeight.Medium)
             }
             TextButton(onClick = onChangePin) {
-                Text("Change PIN", color = Warn, fontSize = 14.sp, fontWeight = FontWeight.Medium)
+                SmallIcon(R.drawable.ic_shield_check)
+                Text("Change PIN", color = Accent, fontSize = 14.sp, fontWeight = FontWeight.Medium)
             }
         }
         if (bioAvailable) {
             TextButton(onClick = onToggleBio) {
+                SmallIcon(R.drawable.ic_fingerprint, Muted)
                 Text(
                     if (bioEnabled) "Fingerprint unlock: On" else "Fingerprint unlock: Off",
                     color = Muted,
@@ -432,6 +481,12 @@ fun LockScreen(
             }
         }
     }
+}
+
+@Composable
+private fun SmallIcon(@DrawableRes icon: Int, tint: Color = Accent) {
+    Icon(painterResource(icon), contentDescription = null, tint = tint, modifier = Modifier.size(18.dp))
+    Spacer(Modifier.width(6.dp))
 }
 
 /**
@@ -444,8 +499,7 @@ fun RepairCard() {
     Column(
         modifier = Modifier
             .fillMaxWidth()
-            .clip(RoundedCornerShape(20.dp))
-            .background(Card)
+            .card(RoundedCornerShape(20.dp))
             .padding(18.dp)
     ) {
         Text("The lock was reset", color = Bad, fontSize = 16.sp, fontWeight = FontWeight.SemiBold)
@@ -454,7 +508,7 @@ fun RepairCard() {
             "A wipe makes the lock forget every paired phone. This phone still has the old pairing, so it can't connect.\n\n" +
                 "1. Open Bluetooth settings\n" +
                 "2. Tap ⚙ next to RollingLock → Unpair\n" +
-                "3. Come back, tap Scan & connect and enter the lock's new 6-digit key",
+                "3. Come back, tap Connect and enter the lock's new 6-digit key",
             color = TextHi,
             fontSize = 13.sp
         )
@@ -467,7 +521,7 @@ fun RepairCard() {
             },
             modifier = Modifier.fillMaxWidth().height(48.dp),
             shape = RoundedCornerShape(14.dp),
-            colors = ButtonDefaults.buttonColors(containerColor = Bad, contentColor = Bg)
+            colors = ButtonDefaults.buttonColors(containerColor = Bad, contentColor = Color.White)
         ) { Text("Open Bluetooth settings", fontWeight = FontWeight.SemiBold) }
     }
 }
@@ -491,16 +545,16 @@ fun AlertsCard(onAllowNotifications: () -> Unit) {
     Column(
         modifier = Modifier
             .fillMaxWidth()
-            .clip(RoundedCornerShape(24.dp))
-            .background(Card)
+            .card()
             .padding(18.dp)
     ) {
         Row(verticalAlignment = Alignment.CenterVertically) {
-            Text("ALERTS", color = Muted, fontSize = 12.sp, letterSpacing = 3.sp, modifier = Modifier.weight(1f))
+            SectionTitle(R.drawable.ic_bell, "Alerts", Modifier.weight(1f))
             if (items.isNotEmpty()) {
                 TextButton(onClick = { Alerts.clear(context) }) { Text("Clear", color = Muted, fontSize = 13.sp) }
             }
         }
+        Spacer(Modifier.height(10.dp))
         Row(verticalAlignment = Alignment.CenterVertically) {
             Box(Modifier.size(10.dp).clip(CircleShape).background(color))
             Spacer(Modifier.width(10.dp))
@@ -631,11 +685,10 @@ fun WifiCard(ui: LockUiState, ble: LockBle) {
     Column(
         modifier = Modifier
             .fillMaxWidth()
-            .clip(RoundedCornerShape(24.dp))
-            .background(Card)
+            .card()
             .padding(18.dp)
     ) {
-        Text("LOCK WI-FI", color = Muted, fontSize = 12.sp, letterSpacing = 3.sp)
+        SectionTitle(R.drawable.ic_wifi, "Lock Wi-Fi")
         Spacer(Modifier.height(10.dp))
         Row(verticalAlignment = Alignment.CenterVertically) {
             Box(Modifier.size(10.dp).clip(CircleShape).background(color))
@@ -657,7 +710,7 @@ fun WifiCard(ui: LockUiState, ble: LockBle) {
                         enabled = status.isNotEmpty(),
                         modifier = Modifier.fillMaxWidth().height(48.dp),
                         shape = RoundedCornerShape(14.dp),
-                        colors = ButtonDefaults.buttonColors(containerColor = Accent, contentColor = Bg)
+                        colors = ButtonDefaults.buttonColors(containerColor = Accent, contentColor = Color.White)
                     ) {
                         Text(if (saved) "Change Wi-Fi" else "Set up Wi-Fi", fontWeight = FontWeight.SemiBold)
                     }
@@ -702,7 +755,12 @@ fun WifiCard(ui: LockUiState, ble: LockBle) {
                                     overflow = TextOverflow.Ellipsis,
                                     modifier = Modifier.weight(1f)
                                 )
-                                if (net.locked) Text("🔒", fontSize = 13.sp, color = Muted)
+                                if (net.locked) Icon(
+                                    painterResource(R.drawable.ic_lock),
+                                    contentDescription = "Password protected",
+                                    tint = Muted,
+                                    modifier = Modifier.size(16.dp)
+                                )
                             }
                         }
                     }
@@ -764,7 +822,7 @@ fun WifiCard(ui: LockUiState, ble: LockBle) {
                             enabled = password.isNotEmpty(),
                             modifier = Modifier.weight(1f).height(48.dp),
                             shape = RoundedCornerShape(14.dp),
-                            colors = ButtonDefaults.buttonColors(containerColor = Accent, contentColor = Bg)
+                            colors = ButtonDefaults.buttonColors(containerColor = Accent, contentColor = Color.White)
                         ) { Text("Connect", fontWeight = FontWeight.SemiBold) }
                     }
                 }

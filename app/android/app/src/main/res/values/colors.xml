@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="app_bg">#FF0B1220</color>
-    <color name="alert_accent">#FF4F9DFF</color>
+    <!-- RollKey brand palette (from the R1 packaging) -->
+    <color name="app_bg">#FFF4F3EF</color>
+    <color name="alert_accent">#FF0E7C71</color>
 </resources>

@@ -12,7 +12,10 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.systemBarsPadding
+import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.Icon
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
@@ -25,6 +28,8 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
@@ -35,12 +40,11 @@ enum class PinMode { CREATE, UNLOCK }
 
 const val PIN_LEN = 6
 
-private val PBg     = Color(0xFF0B1220)
-private val PCard   = Color(0xFF131C2E)
-private val PAccent = Color(0xFF4F9DFF)
-private val PBad    = Color(0xFFFF6B6B)
-private val PMuted  = Color(0xFF8A97AD)
-private val PText   = Color(0xFFEAF0FA)
+private val PBg     = Brand.Paper
+private val PAccent = Brand.Teal
+private val PBad    = Brand.Bad
+private val PMuted  = Brand.Body
+private val PText   = Brand.Ink
 
 /**
  * Full-screen PIN pad.
@@ -131,14 +135,10 @@ fun PinScreen(
         horizontalAlignment = Alignment.CenterHorizontally,
         verticalArrangement = Arrangement.Center
     ) {
-        Text(
-            "ROLLING LOCK",
-            color = PAccent,
-            fontSize = 14.sp,
-            fontWeight = FontWeight.SemiBold,
-            letterSpacing = 4.sp
-        )
-        Spacer(Modifier.height(28.dp))
+        BrandMark(64.dp)
+        Spacer(Modifier.height(10.dp))
+        Text("RollKey", color = PText, fontSize = 24.sp, fontWeight = FontWeight.Bold)
+        Spacer(Modifier.height(22.dp))
         Text(title, color = PText, fontSize = 22.sp, fontWeight = FontWeight.SemiBold)
         Spacer(Modifier.height(6.dp))
         Text(subtitle, color = PMuted, fontSize = 13.sp, textAlign = TextAlign.Center)
@@ -150,7 +150,7 @@ fun PinScreen(
                     Modifier
                         .size(14.dp)
                         .clip(CircleShape)
-                        .background(if (i < entry.length) PAccent else PCard)
+                        .background(if (i < entry.length) PAccent else Brand.Panel)
                 )
             }
         }
@@ -173,20 +173,35 @@ fun PinScreen(
         }
         Spacer(Modifier.height(12.dp))
 
-        listOf("123", "456", "789").forEach { row ->
-            Row(horizontalArrangement = Arrangement.spacedBy(20.dp)) {
-                row.forEach { c -> PinKey(c.toString()) { press(c) } }
+        // Keypad, drawn like the lock's own keypad
+        Column(
+            modifier = Modifier
+                .clip(RoundedCornerShape(28.dp))
+                .background(Brand.Device)
+                .padding(16.dp),
+            verticalArrangement = Arrangement.spacedBy(12.dp)
+        ) {
+            listOf("123", "456", "789").forEach { row ->
+                Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                    row.forEach { c -> PinKey(c.toString()) { press(c) } }
+                }
             }
-            Spacer(Modifier.height(16.dp))
-        }
-        Row(horizontalArrangement = Arrangement.spacedBy(20.dp)) {
-            if (onCancel != null) PinTextKey("Cancel") { onCancel() } else PinTextKey("") {}
-            PinKey("0") { press('0') }
-            PinTextKey("\u232B") { if (entry.isNotEmpty()) entry = entry.dropLast(1) }
+            Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                if (onCancel != null) PinTextKey("Cancel") { onCancel() } else PinTextKey("") {}
+                PinKey("0") { press('0') }
+                PinTextKey("\u232B") { if (entry.isNotEmpty()) entry = entry.dropLast(1) }
+            }
         }
         if (onBiometric != null) {
-            Spacer(Modifier.height(8.dp))
+            Spacer(Modifier.height(12.dp))
             TextButton(onClick = onBiometric) {
+                Icon(
+                    painterResource(R.drawable.ic_fingerprint),
+                    contentDescription = null,
+                    tint = PAccent,
+                    modifier = Modifier.size(20.dp)
+                )
+                Spacer(Modifier.width(8.dp))
                 Text("Use fingerprint", color = PAccent, fontSize = 14.sp)
             }
         }
@@ -197,13 +212,13 @@ fun PinScreen(
 private fun PinKey(label: String, onClick: () -> Unit) {
     Box(
         modifier = Modifier
-            .size(72.dp)
-            .clip(CircleShape)
-            .background(PCard)
+            .size(width = 76.dp, height = 62.dp)
+            .clip(RoundedCornerShape(14.dp))
+            .background(Brand.Key)
             .clickable { onClick() },
         contentAlignment = Alignment.Center
     ) {
-        Text(label, color = PText, fontSize = 26.sp, fontWeight = FontWeight.Medium)
+        Text(label, color = Color.White, fontSize = 24.sp, fontWeight = FontWeight.Medium, fontFamily = FontFamily.Monospace)
     }
 }
 
@@ -211,11 +226,11 @@ private fun PinKey(label: String, onClick: () -> Unit) {
 private fun PinTextKey(label: String, onClick: () -> Unit) {
     Box(
         modifier = Modifier
-            .size(72.dp)
-            .clip(CircleShape)
+            .size(width = 76.dp, height = 62.dp)
+            .clip(RoundedCornerShape(14.dp))
             .clickable(enabled = label.isNotEmpty()) { onClick() },
         contentAlignment = Alignment.Center
     ) {
-        Text(label, color = PMuted, fontSize = if (label.length > 1) 14.sp else 24.sp)
+        Text(label, color = Color.White.copy(alpha = 0.7f), fontSize = if (label.length > 1) 14.sp else 24.sp)
     }
 }
