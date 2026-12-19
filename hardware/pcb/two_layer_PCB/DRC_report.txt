@@ -1,0 +1,52 @@
+** Drc report for pkg/two_layer_PCB/two_layer_PCB.kicad_pcb **
+** Created on 2026-11-12 17:29:53 **
+
+** Found 11 DRC violations **
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(146.7300 mm, 98.6700 mm): Line on F.Silkscreen
+    @(146.4300 mm, 124.1300 mm): Reference 'R3'
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(146.7300 mm, 98.6700 mm): Line on F.Silkscreen
+    @(146.4300 mm, 111.4300 mm): Reference 'R2'
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(114.9000 mm, 130.2700 mm): Reference 'J2'
+    @(117.5100 mm, 130.2400 mm): Line on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(152.2900 mm, 111.0600 mm): Line on F.Silkscreen
+    @(156.5700 mm, 111.0300 mm): Reference 'R4'
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(156.5700 mm, 111.0300 mm): Reference 'R4'
+    @(156.0000 mm, 111.0500 mm): Line on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; Severity: warning
+    @(146.4300 mm, 124.1300 mm): Reference 'R3'
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; Severity: warning
+    @(146.4300 mm, 111.4300 mm): Reference 'R2'
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; Severity: warning
+    @(157.8000 mm, 151.6000 mm): Line on Edge.Cuts
+    @(116.9000 mm, 152.0500 mm): Reference 'C2'
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; Severity: warning
+    @(159.3000 mm, 95.9000 mm): Line on Edge.Cuts
+    @(159.3500 mm, 130.2500 mm): Reference 'J5'
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; Severity: warning
+    @(110.6000 mm, 150.1000 mm): Line on Edge.Cuts
+    @(110.4500 mm, 134.0500 mm): Reference 'J3'
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; Severity: warning
+    @(159.3000 mm, 95.9000 mm): Line on Edge.Cuts
+    @(159.3500 mm, 104.7500 mm): Reference 'J6'
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** End of Report **

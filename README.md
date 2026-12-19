@@ -145,25 +145,30 @@ Package `com.rollkey.rollinglock`, Kotlin + Jetpack Compose. Details: [app/andro
 | Signal | GPIO |
 | :--- | :--- |
 | OLED SDA / SCL | 21 / 22 |
-| Keypad rows 1-4 | 16, 32, 33, 25 |
-| Keypad columns 1-4 | 26, 27, 14, 13 |
+| Keypad header J2: R1–R4 (as labelled on the PCB) | 13, 14, 27, 26 |
+| Keypad header J2: C1–C4 (as labelled on the PCB) | 25, 33, 32, 16 |
 | Red / green LED | 23 / 19 |
 | Buzzer | 18 |
 | Solenoid MOSFET gate | 4 |
 
-### Schematic and PCB (KiCad)
+> The keypad ribbon is plugged into J2 **reversed**, so in the firmware the keypad's rows are on GPIO **16, 32, 33, 25** and its columns on **26, 27, 14, 13** (`rowPins` / `colPins` in the sketch).
+
+### Schematic
 
 <p align="center">
-  <img src="hardware/schematics/rollkey_kicad_schematic.png" alt="KiCad schematic" width="800"><br>
-  <em>Full schematic, drawn in KiCad.</em>
+  <img src="hardware/schematics/rolling_lock_final_schematic_25V.png" alt="Circuit schematic" width="800"><br>
+  <em>Full circuit: power, ESP32, OLED, keypad, indicators and solenoid driver.</em>
 </p>
 
-<p align="center">
-  <img src="hardware/pcb/rollkey_pcb_3d.png" alt="KiCad PCB design" width="600"><br>
-  <em>PCB design in KiCad.</em>
-</p>
+### PCB (KiCad 7)
 
-KiCad project files (schematic and PCB): [hardware/pcb/kicad/](hardware/pcb/kicad/)
+A 48.3 × 57.3 mm ESP32 carrier board, all through-hole, in two versions: **single-layer** (made to a local vendor's single-sided rules) and **two-layer** (for a PCB fab). The board was generated, placed and routed with **Python scripts using KiCad's `pcbnew` API**, and both versions pass DRC with 0 unconnected items.
+
+| Assembly (top) | Top copper (two-layer) |
+| :---: | :---: |
+| <img src="hardware/pcb/two_layer_PCB/preview/assembly_top.png" alt="PCB assembly view" width="330"> | <img src="hardware/pcb/two_layer_PCB/preview/copper_top.png" alt="PCB top copper" width="330"> |
+
+KiCad project files, Gerbers and the generation scripts: [hardware/pcb/](hardware/pcb/)
 
 Wiring table (wire gauges and currents) and BOM: [hardware/README.md](hardware/README.md).
 
@@ -231,8 +236,8 @@ rollinglock/
 │   ├── android/                              ← RollKey app (Android Studio project)
 │   └── archive/android_v1/                   ← earlier app sources
 ├── hardware/
-│   ├── schematics/                           ← KiCad schematic image (+ earlier revisions)
-│   ├── pcb/kicad/                            ← KiCad project files (schematic + PCB)
+│   ├── schematics/                           ← circuit schematic (+ earlier revisions)
+│   ├── pcb/                                  ← KiCad 7 PCB: single_layer_PCB/, two_layer_PCB/, scripts/ (Gerbers included)
 │   └── photos/                               ← hardware photos
 ├── docs/
 │   ├── images/                               ← product photos, app screenshots, website QR, demo thumbnail

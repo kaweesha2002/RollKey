@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "RollingLock")(type "KiCad")(uri "${KIPRJMOD}/RollingLock.pretty")(options "")(descr "ESP32 socket + wire link"))
+)

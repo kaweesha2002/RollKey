@@ -1,0 +1,78 @@
+** Drc report for pkg/single_layer_PCB/single_layer_PCB.kicad_pcb **
+** Created on 2026-11-13 03:47:04 **
+
+** Found 18 DRC violations **
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(146.7300 mm, 98.6700 mm): Line on F.Silkscreen
+    @(146.4300 mm, 124.1300 mm): Reference 'R3'
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(146.7300 mm, 98.6700 mm): Line on F.Silkscreen
+    @(146.4300 mm, 111.4300 mm): Reference 'R2'
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(131.2000 mm, 114.6000 mm): PCB Text 'single layer PCB' on F.Silkscreen
+    @(121.5000 mm, 115.2400 mm): Footprint Text 'D33' of U1
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(117.5100 mm, 130.2400 mm): Line on F.Silkscreen
+    @(113.8000 mm, 130.2700 mm): Reference 'J2'
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(113.8000 mm, 130.2500 mm): Line on F.Silkscreen
+    @(113.8000 mm, 130.2700 mm): Reference 'J2'
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(156.5700 mm, 111.0300 mm): Reference 'R4'
+    @(152.2900 mm, 111.0600 mm): Line on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; Severity: warning
+    @(156.5700 mm, 111.0300 mm): Reference 'R4'
+    @(156.0000 mm, 111.0500 mm): Line on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; Severity: warning
+    @(113.1000 mm, 96.1000 mm): Line on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; Severity: warning
+    @(113.8000 mm, 96.4000 mm): Reference 'J1'
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; Severity: warning
+    @(146.4300 mm, 124.1300 mm): Reference 'R3'
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; Severity: warning
+    @(146.4300 mm, 111.4300 mm): Reference 'R2'
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; Severity: warning
+    @(110.6000 mm, 150.1000 mm): Line on Edge.Cuts
+    @(112.4000 mm, 106.3500 mm): PCB Text 'SDA' on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; Severity: warning
+    @(110.6000 mm, 150.1000 mm): Line on Edge.Cuts
+    @(112.4000 mm, 103.8100 mm): PCB Text 'SCK' on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; Severity: warning
+    @(110.6000 mm, 150.1000 mm): Line on Edge.Cuts
+    @(112.4000 mm, 98.7300 mm): PCB Text 'VDD' on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; Severity: warning
+    @(110.6000 mm, 150.1000 mm): Line on Edge.Cuts
+    @(110.4500 mm, 134.0500 mm): Reference 'J3'
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; Severity: warning
+    @(159.3000 mm, 95.9000 mm): Line on Edge.Cuts
+    @(159.3500 mm, 104.7500 mm): Reference 'J6'
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; Severity: warning
+    @(159.3000 mm, 95.9000 mm): Line on Edge.Cuts
+    @(159.3500 mm, 130.2500 mm): Reference 'J5'
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; Severity: warning
+    @(157.8000 mm, 151.6000 mm): Line on Edge.Cuts
+    @(116.9000 mm, 152.0500 mm): Reference 'C2'
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** End of Report **
