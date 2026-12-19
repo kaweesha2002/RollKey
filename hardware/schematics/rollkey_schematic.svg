@@ -1,0 +1,557 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1754" height="1240" viewBox="0 0 1754 1240">
+<rect width="1754" height="1240" fill="#F5F4EF"/>
+<rect x="20" y="20" width="1714" height="1200" fill="none" stroke="#840000" stroke-width="1.5"/>
+<rect x="40" y="40" width="1674" height="1160" fill="none" stroke="#840000" stroke-width="1.5"/>
+<text x="179.5" y="35" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="12" fill="#840000" text-anchor="middle" font-weight="normal">1</text>
+<text x="179.5" y="1215" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="12" fill="#840000" text-anchor="middle" font-weight="normal">1</text>
+<polyline points="319.0,20 319.0,40" fill="none" stroke="#840000" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="319.0,1200 319.0,1220" fill="none" stroke="#840000" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="458.5" y="35" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="12" fill="#840000" text-anchor="middle" font-weight="normal">2</text>
+<text x="458.5" y="1215" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="12" fill="#840000" text-anchor="middle" font-weight="normal">2</text>
+<polyline points="598.0,20 598.0,40" fill="none" stroke="#840000" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="598.0,1200 598.0,1220" fill="none" stroke="#840000" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="737.5" y="35" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="12" fill="#840000" text-anchor="middle" font-weight="normal">3</text>
+<text x="737.5" y="1215" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="12" fill="#840000" text-anchor="middle" font-weight="normal">3</text>
+<polyline points="877.0,20 877.0,40" fill="none" stroke="#840000" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="877.0,1200 877.0,1220" fill="none" stroke="#840000" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1016.5" y="35" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="12" fill="#840000" text-anchor="middle" font-weight="normal">4</text>
+<text x="1016.5" y="1215" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="12" fill="#840000" text-anchor="middle" font-weight="normal">4</text>
+<polyline points="1156.0,20 1156.0,40" fill="none" stroke="#840000" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1156.0,1200 1156.0,1220" fill="none" stroke="#840000" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1295.5" y="35" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="12" fill="#840000" text-anchor="middle" font-weight="normal">5</text>
+<text x="1295.5" y="1215" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="12" fill="#840000" text-anchor="middle" font-weight="normal">5</text>
+<polyline points="1435.0,20 1435.0,40" fill="none" stroke="#840000" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1435.0,1200 1435.0,1220" fill="none" stroke="#840000" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1574.5" y="35" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="12" fill="#840000" text-anchor="middle" font-weight="normal">6</text>
+<text x="1574.5" y="1215" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="12" fill="#840000" text-anchor="middle" font-weight="normal">6</text>
+<text x="30" y="190.0" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="12" fill="#840000" text-anchor="middle" font-weight="normal">A</text>
+<text x="1724" y="190.0" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="12" fill="#840000" text-anchor="middle" font-weight="normal">A</text>
+<polyline points="20,330.0 40,330.0" fill="none" stroke="#840000" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1714,330.0 1734,330.0" fill="none" stroke="#840000" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="30" y="480.0" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="12" fill="#840000" text-anchor="middle" font-weight="normal">B</text>
+<text x="1724" y="480.0" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="12" fill="#840000" text-anchor="middle" font-weight="normal">B</text>
+<polyline points="20,620.0 40,620.0" fill="none" stroke="#840000" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1714,620.0 1734,620.0" fill="none" stroke="#840000" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="30" y="770.0" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="12" fill="#840000" text-anchor="middle" font-weight="normal">C</text>
+<text x="1724" y="770.0" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="12" fill="#840000" text-anchor="middle" font-weight="normal">C</text>
+<polyline points="20,910.0 40,910.0" fill="none" stroke="#840000" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1714,910.0 1734,910.0" fill="none" stroke="#840000" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="30" y="1060.0" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="12" fill="#840000" text-anchor="middle" font-weight="normal">D</text>
+<text x="1724" y="1060.0" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="12" fill="#840000" text-anchor="middle" font-weight="normal">D</text>
+<rect x="60" y="60" width="600" height="440" fill="none" stroke="#0000C2" stroke-width="1.2" stroke-dasharray="8,5"/>
+<text x="70" y="82" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="15" fill="#0000C2" text-anchor="start" font-weight="bold">POWER</text>
+<rect x="60" y="520" width="600" height="560" fill="none" stroke="#0000C2" stroke-width="1.2" stroke-dasharray="8,5"/>
+<text x="70" y="542" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="15" fill="#0000C2" text-anchor="start" font-weight="bold">USER INTERFACE</text>
+<rect x="680" y="60" width="490" height="1020" fill="none" stroke="#0000C2" stroke-width="1.2" stroke-dasharray="8,5"/>
+<text x="690" y="82" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="15" fill="#0000C2" text-anchor="start" font-weight="bold">MICROCONTROLLER</text>
+<rect x="1190" y="60" width="504" height="330" fill="none" stroke="#0000C2" stroke-width="1.2" stroke-dasharray="8,5"/>
+<text x="1200" y="82" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="15" fill="#0000C2" text-anchor="start" font-weight="bold">INDICATORS</text>
+<rect x="1190" y="410" width="504" height="450" fill="none" stroke="#0000C2" stroke-width="1.2" stroke-dasharray="8,5"/>
+<text x="1200" y="432" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="15" fill="#0000C2" text-anchor="start" font-weight="bold">LOCK DRIVER</text>
+<rect x="100" y="135.0" width="22" height="60.0" fill="#FFFFC2" stroke="#840000" stroke-width="1.8"/>
+<rect x="113" y="148" width="9" height="4" fill="#840000"/>
+<polyline points="122,150 150,150" fill="none" stroke="#840000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="140" y="146" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="10" fill="#A90000" text-anchor="end" font-weight="normal">1</text>
+<text x="92" y="154" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="11" fill="#006464" text-anchor="end" font-weight="normal">+5V</text>
+<rect x="113" y="178" width="9" height="4" fill="#840000"/>
+<polyline points="122,180 150,180" fill="none" stroke="#840000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="140" y="176" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="10" fill="#A90000" text-anchor="end" font-weight="normal">2</text>
+<text x="92" y="184" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="11" fill="#006464" text-anchor="end" font-weight="normal">GND</text>
+<text x="111" y="125.0" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#006464" text-anchor="middle" font-weight="normal">J3</text>
+<text x="111" y="215.0" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#006464" text-anchor="middle" font-weight="normal">UPS 5V in</text>
+<polyline points="150,150 350,150" fill="none" stroke="#009600" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(190,150) rotate(0)">
+<polyline points="0,0 0,-22" fill="none" stroke="#840000" stroke-width="1.8"/>
+<polyline points="-8,-14 0,-24 8,-14" fill="none" stroke="#840000" stroke-width="1.8" stroke-linejoin="round"/>
+</g>
+<text x="190" y="116" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#006464" text-anchor="middle" font-weight="normal">+5V</text>
+<circle cx="190" cy="150" r="4.5" fill="#009600"/>
+<circle cx="230" cy="150" r="4.5" fill="#009600"/>
+<polyline points="230,150 230,180.0" fill="none" stroke="#009600" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="230,190.0 230,220" fill="none" stroke="#009600" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="216" y="176.0" width="28" height="5" fill="none" stroke="#840000" stroke-width="1.8"/>
+<rect x="216" y="189.0" width="28" height="5" fill="#840000" stroke="#840000" stroke-width="1.8"/>
+<text x="208" y="176.0" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#840000" text-anchor="middle" font-weight="normal">+</text>
+<text x="250" y="182.0" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#006464" text-anchor="start" font-weight="normal">C2</text>
+<text x="250" y="198.0" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#006464" text-anchor="start" font-weight="normal">470uF</text>
+<g transform="translate(230,220) rotate(180)">
+<polyline points="0,0 0,-14 -12,-14 0,-28 12,-14 0,-14" fill="none" stroke="#840000" stroke-width="1.8" stroke-linejoin="round"/>
+</g>
+<text x="230" y="266" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#006464" text-anchor="middle" font-weight="normal">GND</text>
+<circle cx="320" cy="150" r="4.5" fill="#009600"/>
+<polyline points="320,150 320,180.0" fill="none" stroke="#009600" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="320,190.0 320,220" fill="none" stroke="#009600" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="306,180.0 334,180.0" fill="none" stroke="#840000" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="306,190.0 334,190.0" fill="none" stroke="#840000" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="340" y="182.0" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#006464" text-anchor="start" font-weight="normal">C4</text>
+<text x="340" y="198.0" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#006464" text-anchor="start" font-weight="normal">100nF</text>
+<g transform="translate(320,220) rotate(180)">
+<polyline points="0,0 0,-14 -12,-14 0,-28 12,-14 0,-14" fill="none" stroke="#840000" stroke-width="1.8" stroke-linejoin="round"/>
+</g>
+<text x="320" y="266" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#006464" text-anchor="middle" font-weight="normal">GND</text>
+<polyline points="150,180 165,180" fill="none" stroke="#009600" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(165,180) rotate(180)">
+<polyline points="0,0 0,-14 -12,-14 0,-28 12,-14 0,-14" fill="none" stroke="#840000" stroke-width="1.8" stroke-linejoin="round"/>
+</g>
+<text x="165" y="226" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#006464" text-anchor="middle" font-weight="normal">GND</text>
+<polyline points="350,150 365,150" fill="none" stroke="#009600" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="395,150 410,150" fill="none" stroke="#009600" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="365" y="143" width="30" height="14" fill="none" stroke="#840000" stroke-width="1.8"/>
+<polyline points="360,150 400,150" fill="none" stroke="#840000" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="380.0" y="136" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#006464" text-anchor="middle" font-weight="normal">F1</text>
+<text x="380.0" y="176" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#006464" text-anchor="middle" font-weight="normal">3A</text>
+<polyline points="410,150 566,150 566,330 572,330" fill="none" stroke="#009600" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="460" y="145" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#0F0F0F" text-anchor="start" font-weight="normal">+5V_F</text>
+<circle cx="440" cy="150" r="4.5" fill="#009600"/>
+<polyline points="440,150 440,180.0" fill="none" stroke="#009600" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="440,190.0 440,220" fill="none" stroke="#009600" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="426" y="176.0" width="28" height="5" fill="none" stroke="#840000" stroke-width="1.8"/>
+<rect x="426" y="189.0" width="28" height="5" fill="#840000" stroke="#840000" stroke-width="1.8"/>
+<text x="418" y="176.0" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#840000" text-anchor="middle" font-weight="normal">+</text>
+<text x="460" y="182.0" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#006464" text-anchor="start" font-weight="normal">C1</text>
+<text x="460" y="198.0" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#006464" text-anchor="start" font-weight="normal">470uF</text>
+<g transform="translate(440,220) rotate(180)">
+<polyline points="0,0 0,-14 -12,-14 0,-28 12,-14 0,-14" fill="none" stroke="#840000" stroke-width="1.8" stroke-linejoin="round"/>
+</g>
+<text x="440" y="266" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#006464" text-anchor="middle" font-weight="normal">GND</text>
+<circle cx="515" cy="150" r="4.5" fill="#009600"/>
+<polyline points="515,150 515,180.0" fill="none" stroke="#009600" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="515,190.0 515,220" fill="none" stroke="#009600" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="501,180.0 529,180.0" fill="none" stroke="#840000" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="501,190.0 529,190.0" fill="none" stroke="#840000" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="535" y="182.0" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#006464" text-anchor="start" font-weight="normal">C3</text>
+<text x="535" y="198.0" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#006464" text-anchor="start" font-weight="normal">100nF</text>
+<g transform="translate(515,220) rotate(180)">
+<polyline points="0,0 0,-14 -12,-14 0,-28 12,-14 0,-14" fill="none" stroke="#840000" stroke-width="1.8" stroke-linejoin="round"/>
+</g>
+<text x="515" y="266" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#006464" text-anchor="middle" font-weight="normal">GND</text>
+<rect x="600" y="315.0" width="22" height="120.0" fill="#FFFFC2" stroke="#840000" stroke-width="1.8"/>
+<rect x="600" y="328" width="9" height="4" fill="#840000"/>
+<polyline points="572,330 600,330" fill="none" stroke="#840000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="578" y="326" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="10" fill="#A90000" text-anchor="start" font-weight="normal">1</text>
+<text x="630" y="334" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="11" fill="#006464" text-anchor="start" font-weight="normal">IN+</text>
+<rect x="600" y="358" width="9" height="4" fill="#840000"/>
+<polyline points="572,360 600,360" fill="none" stroke="#840000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="578" y="356" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="10" fill="#A90000" text-anchor="start" font-weight="normal">2</text>
+<text x="630" y="364" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="11" fill="#006464" text-anchor="start" font-weight="normal">IN-</text>
+<rect x="600" y="388" width="9" height="4" fill="#840000"/>
+<polyline points="572,390 600,390" fill="none" stroke="#840000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="578" y="386" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="10" fill="#A90000" text-anchor="start" font-weight="normal">3</text>
+<text x="630" y="394" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="11" fill="#006464" text-anchor="start" font-weight="normal">OUT-</text>
+<rect x="600" y="418" width="9" height="4" fill="#840000"/>
+<polyline points="572,420 600,420" fill="none" stroke="#840000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="578" y="416" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="10" fill="#A90000" text-anchor="start" font-weight="normal">4</text>
+<text x="630" y="424" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="11" fill="#006464" text-anchor="start" font-weight="normal">OUT+</text>
+<text x="611" y="305.0" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#006464" text-anchor="middle" font-weight="normal">J4</text>
+<text x="611" y="455.0" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#006464" text-anchor="middle" font-weight="normal">Boost 5V to 9V</text>
+<polyline points="572,360 535,360" fill="none" stroke="#009600" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(535,360) rotate(270)">
+<polyline points="0,0 0,-14 -12,-14 0,-28 12,-14 0,-14" fill="none" stroke="#840000" stroke-width="1.8" stroke-linejoin="round"/>
+</g>
+<text x="497" y="365" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#006464" text-anchor="end" font-weight="normal">GND</text>
+<polyline points="572,390 535,390" fill="none" stroke="#009600" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(535,390) rotate(270)">
+<polyline points="0,0 0,-14 -12,-14 0,-28 12,-14 0,-14" fill="none" stroke="#840000" stroke-width="1.8" stroke-linejoin="round"/>
+</g>
+<text x="497" y="395" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#006464" text-anchor="end" font-weight="normal">GND</text>
+<polyline points="572,420 535,420" fill="none" stroke="#009600" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(535,420) rotate(270)">
+<polyline points="0,0 0,-22" fill="none" stroke="#840000" stroke-width="1.8"/>
+<polyline points="-8,-14 0,-24 8,-14" fill="none" stroke="#840000" stroke-width="1.8" stroke-linejoin="round"/>
+</g>
+<text x="503" y="425" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#006464" text-anchor="end" font-weight="normal">+9V</text>
+<text x="75" y="452" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="12" fill="#0000C2" text-anchor="start" font-weight="normal">J3: UPS module 5 V output (Type-C charger, 2x 18650 in parallel).</text>
+<text x="75" y="469" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="12" fill="#0000C2" text-anchor="start" font-weight="normal">J4: XL6009 boost module. Set it to 9 V before connecting the lock.</text>
+<text x="75" y="486" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="12" fill="#0000C2" text-anchor="start" font-weight="normal">C1, C2: 470 uF 25 V. C2 at the ESP32 VIN, C1 at the boost input.</text>
+<rect x="110" y="575.0" width="22" height="120.0" fill="#FFFFC2" stroke="#840000" stroke-width="1.8"/>
+<rect x="123" y="588" width="9" height="4" fill="#840000"/>
+<polyline points="132,590 160,590" fill="none" stroke="#840000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="150" y="586" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="10" fill="#A90000" text-anchor="end" font-weight="normal">1</text>
+<text x="102" y="594" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="11" fill="#006464" text-anchor="end" font-weight="normal">VDD</text>
+<rect x="123" y="618" width="9" height="4" fill="#840000"/>
+<polyline points="132,620 160,620" fill="none" stroke="#840000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="150" y="616" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="10" fill="#A90000" text-anchor="end" font-weight="normal">2</text>
+<text x="102" y="624" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="11" fill="#006464" text-anchor="end" font-weight="normal">GND</text>
+<rect x="123" y="648" width="9" height="4" fill="#840000"/>
+<polyline points="132,650 160,650" fill="none" stroke="#840000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="150" y="646" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="10" fill="#A90000" text-anchor="end" font-weight="normal">3</text>
+<text x="102" y="654" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="11" fill="#006464" text-anchor="end" font-weight="normal">SCK</text>
+<rect x="123" y="678" width="9" height="4" fill="#840000"/>
+<polyline points="132,680 160,680" fill="none" stroke="#840000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="150" y="676" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="10" fill="#A90000" text-anchor="end" font-weight="normal">4</text>
+<text x="102" y="684" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="11" fill="#006464" text-anchor="end" font-weight="normal">SDA</text>
+<text x="121" y="565.0" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#006464" text-anchor="middle" font-weight="normal">J1</text>
+<text x="121" y="715.0" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#006464" text-anchor="middle" font-weight="normal">OLED (SH1106)</text>
+<polyline points="160,590 215,590" fill="none" stroke="#009600" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(215,590) rotate(0)">
+<polyline points="0,0 0,-22" fill="none" stroke="#840000" stroke-width="1.8"/>
+<polyline points="-8,-14 0,-24 8,-14" fill="none" stroke="#840000" stroke-width="1.8" stroke-linejoin="round"/>
+</g>
+<text x="215" y="556" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#006464" text-anchor="middle" font-weight="normal">+3V3</text>
+<polyline points="160,620 215,620" fill="none" stroke="#009600" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(215,620) rotate(90)">
+<polyline points="0,0 0,-14 -12,-14 0,-28 12,-14 0,-14" fill="none" stroke="#840000" stroke-width="1.8" stroke-linejoin="round"/>
+</g>
+<text x="253" y="625" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#006464" text-anchor="start" font-weight="normal">GND</text>
+<polyline points="160,650 300,650" fill="none" stroke="#009600" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="190" y="645" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#0F0F0F" text-anchor="start" font-weight="normal">OLED_SCK</text>
+<polyline points="160,680 300,680" fill="none" stroke="#009600" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="190" y="675" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#0F0F0F" text-anchor="start" font-weight="normal">OLED_SDA</text>
+<rect x="110" y="775.0" width="22" height="240.0" fill="#FFFFC2" stroke="#840000" stroke-width="1.8"/>
+<rect x="123" y="788" width="9" height="4" fill="#840000"/>
+<polyline points="132,790 160,790" fill="none" stroke="#840000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="150" y="786" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="10" fill="#A90000" text-anchor="end" font-weight="normal">1</text>
+<text x="102" y="794" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="11" fill="#006464" text-anchor="end" font-weight="normal">R1</text>
+<rect x="123" y="818" width="9" height="4" fill="#840000"/>
+<polyline points="132,820 160,820" fill="none" stroke="#840000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="150" y="816" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="10" fill="#A90000" text-anchor="end" font-weight="normal">2</text>
+<text x="102" y="824" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="11" fill="#006464" text-anchor="end" font-weight="normal">R2</text>
+<rect x="123" y="848" width="9" height="4" fill="#840000"/>
+<polyline points="132,850 160,850" fill="none" stroke="#840000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="150" y="846" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="10" fill="#A90000" text-anchor="end" font-weight="normal">3</text>
+<text x="102" y="854" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="11" fill="#006464" text-anchor="end" font-weight="normal">R3</text>
+<rect x="123" y="878" width="9" height="4" fill="#840000"/>
+<polyline points="132,880 160,880" fill="none" stroke="#840000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="150" y="876" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="10" fill="#A90000" text-anchor="end" font-weight="normal">4</text>
+<text x="102" y="884" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="11" fill="#006464" text-anchor="end" font-weight="normal">R4</text>
+<rect x="123" y="908" width="9" height="4" fill="#840000"/>
+<polyline points="132,910 160,910" fill="none" stroke="#840000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="150" y="906" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="10" fill="#A90000" text-anchor="end" font-weight="normal">5</text>
+<text x="102" y="914" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="11" fill="#006464" text-anchor="end" font-weight="normal">C1</text>
+<rect x="123" y="938" width="9" height="4" fill="#840000"/>
+<polyline points="132,940 160,940" fill="none" stroke="#840000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="150" y="936" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="10" fill="#A90000" text-anchor="end" font-weight="normal">6</text>
+<text x="102" y="944" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="11" fill="#006464" text-anchor="end" font-weight="normal">C2</text>
+<rect x="123" y="968" width="9" height="4" fill="#840000"/>
+<polyline points="132,970 160,970" fill="none" stroke="#840000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="150" y="966" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="10" fill="#A90000" text-anchor="end" font-weight="normal">7</text>
+<text x="102" y="974" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="11" fill="#006464" text-anchor="end" font-weight="normal">C3</text>
+<rect x="123" y="998" width="9" height="4" fill="#840000"/>
+<polyline points="132,1000 160,1000" fill="none" stroke="#840000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="150" y="996" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="10" fill="#A90000" text-anchor="end" font-weight="normal">8</text>
+<text x="102" y="1004" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="11" fill="#006464" text-anchor="end" font-weight="normal">C4</text>
+<text x="121" y="765.0" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#006464" text-anchor="middle" font-weight="normal">J2</text>
+<text x="121" y="1035.0" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#006464" text-anchor="middle" font-weight="normal">Keypad 4x4</text>
+<polyline points="160,790 290,790" fill="none" stroke="#009600" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="185" y="785" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#0F0F0F" text-anchor="start" font-weight="normal">KP_R1</text>
+<polyline points="160,820 290,820" fill="none" stroke="#009600" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="185" y="815" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#0F0F0F" text-anchor="start" font-weight="normal">KP_R2</text>
+<polyline points="160,850 290,850" fill="none" stroke="#009600" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="185" y="845" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#0F0F0F" text-anchor="start" font-weight="normal">KP_R3</text>
+<polyline points="160,880 290,880" fill="none" stroke="#009600" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="185" y="875" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#0F0F0F" text-anchor="start" font-weight="normal">KP_R4</text>
+<polyline points="160,910 290,910" fill="none" stroke="#009600" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="185" y="905" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#0F0F0F" text-anchor="start" font-weight="normal">KP_C1</text>
+<polyline points="160,940 290,940" fill="none" stroke="#009600" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="185" y="935" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#0F0F0F" text-anchor="start" font-weight="normal">KP_C2</text>
+<polyline points="160,970 290,970" fill="none" stroke="#009600" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="185" y="965" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#0F0F0F" text-anchor="start" font-weight="normal">KP_C3</text>
+<polyline points="160,1000 290,1000" fill="none" stroke="#009600" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="185" y="995" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#0F0F0F" text-anchor="start" font-weight="normal">KP_C4</text>
+<text x="75" y="1050" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="12" fill="#0000C2" text-anchor="start" font-weight="normal">The keypad ribbon is plugged into J2 reversed, so in firmware</text>
+<text x="75" y="1067" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="12" fill="#0000C2" text-anchor="start" font-weight="normal">rows = GPIO 16, 32, 33, 25 and columns = GPIO 26, 27, 14, 13.</text>
+<rect x="830" y="134" width="200" height="800" fill="#FFFFC2" stroke="#840000" stroke-width="1.8"/>
+<text x="930.0" y="122" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="14" fill="#006464" text-anchor="middle" font-weight="normal">U1</text>
+<text x="930.0" y="956" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#006464" text-anchor="middle" font-weight="normal">ESP32 DevKit V1 (30-pin)</text>
+<text x="930.0" y="973" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="12" fill="#006464" text-anchor="middle" font-weight="normal">on 2x 1x15 female sockets</text>
+<polyline points="790,170 830,170" fill="none" stroke="#840000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="812" y="166" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="10" fill="#A90000" text-anchor="middle" font-weight="normal">1</text>
+<text x="838" y="174" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="12" fill="#006464" text-anchor="start" font-weight="normal">EN</text>
+<polyline points="783,163 797,177" fill="none" stroke="#0000C2" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="783,177 797,163" fill="none" stroke="#0000C2" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="790,222 830,222" fill="none" stroke="#840000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="812" y="218" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="10" fill="#A90000" text-anchor="middle" font-weight="normal">2</text>
+<text x="838" y="226" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="12" fill="#006464" text-anchor="start" font-weight="normal">VP</text>
+<polyline points="783,215 797,229" fill="none" stroke="#0000C2" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="783,229 797,215" fill="none" stroke="#0000C2" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="790,274 830,274" fill="none" stroke="#840000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="812" y="270" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="10" fill="#A90000" text-anchor="middle" font-weight="normal">3</text>
+<text x="838" y="278" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="12" fill="#006464" text-anchor="start" font-weight="normal">VN</text>
+<polyline points="783,267 797,281" fill="none" stroke="#0000C2" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="783,281 797,267" fill="none" stroke="#0000C2" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="790,326 830,326" fill="none" stroke="#840000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="812" y="322" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="10" fill="#A90000" text-anchor="middle" font-weight="normal">4</text>
+<text x="838" y="330" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="12" fill="#006464" text-anchor="start" font-weight="normal">GPIO34</text>
+<polyline points="783,319 797,333" fill="none" stroke="#0000C2" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="783,333 797,319" fill="none" stroke="#0000C2" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="790,378 830,378" fill="none" stroke="#840000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="812" y="374" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="10" fill="#A90000" text-anchor="middle" font-weight="normal">5</text>
+<text x="838" y="382" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="12" fill="#006464" text-anchor="start" font-weight="normal">GPIO35</text>
+<polyline points="783,371 797,385" fill="none" stroke="#0000C2" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="783,385 797,371" fill="none" stroke="#0000C2" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="790,430 830,430" fill="none" stroke="#840000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="812" y="426" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="10" fill="#A90000" text-anchor="middle" font-weight="normal">6</text>
+<text x="838" y="434" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="12" fill="#006464" text-anchor="start" font-weight="normal">GPIO32</text>
+<polyline points="790,430 695,430" fill="none" stroke="#009600" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="700" y="425" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#0F0F0F" text-anchor="start" font-weight="normal">KP_C3</text>
+<polyline points="790,482 830,482" fill="none" stroke="#840000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="812" y="478" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="10" fill="#A90000" text-anchor="middle" font-weight="normal">7</text>
+<text x="838" y="486" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="12" fill="#006464" text-anchor="start" font-weight="normal">GPIO33</text>
+<polyline points="790,482 695,482" fill="none" stroke="#009600" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="700" y="477" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#0F0F0F" text-anchor="start" font-weight="normal">KP_C2</text>
+<polyline points="790,534 830,534" fill="none" stroke="#840000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="812" y="530" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="10" fill="#A90000" text-anchor="middle" font-weight="normal">8</text>
+<text x="838" y="538" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="12" fill="#006464" text-anchor="start" font-weight="normal">GPIO25</text>
+<polyline points="790,534 695,534" fill="none" stroke="#009600" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="700" y="529" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#0F0F0F" text-anchor="start" font-weight="normal">KP_C1</text>
+<polyline points="790,586 830,586" fill="none" stroke="#840000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="812" y="582" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="10" fill="#A90000" text-anchor="middle" font-weight="normal">9</text>
+<text x="838" y="590" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="12" fill="#006464" text-anchor="start" font-weight="normal">GPIO26</text>
+<polyline points="790,586 695,586" fill="none" stroke="#009600" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="700" y="581" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#0F0F0F" text-anchor="start" font-weight="normal">KP_R4</text>
+<polyline points="790,638 830,638" fill="none" stroke="#840000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="812" y="634" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="10" fill="#A90000" text-anchor="middle" font-weight="normal">10</text>
+<text x="838" y="642" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="12" fill="#006464" text-anchor="start" font-weight="normal">GPIO27</text>
+<polyline points="790,638 695,638" fill="none" stroke="#009600" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="700" y="633" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#0F0F0F" text-anchor="start" font-weight="normal">KP_R3</text>
+<polyline points="790,690 830,690" fill="none" stroke="#840000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="812" y="686" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="10" fill="#A90000" text-anchor="middle" font-weight="normal">11</text>
+<text x="838" y="694" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="12" fill="#006464" text-anchor="start" font-weight="normal">GPIO14</text>
+<polyline points="790,690 695,690" fill="none" stroke="#009600" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="700" y="685" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#0F0F0F" text-anchor="start" font-weight="normal">KP_R2</text>
+<polyline points="790,742 830,742" fill="none" stroke="#840000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="812" y="738" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="10" fill="#A90000" text-anchor="middle" font-weight="normal">12</text>
+<text x="838" y="746" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="12" fill="#006464" text-anchor="start" font-weight="normal">GPIO12</text>
+<polyline points="783,735 797,749" fill="none" stroke="#0000C2" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="783,749 797,735" fill="none" stroke="#0000C2" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="790,794 830,794" fill="none" stroke="#840000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="812" y="790" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="10" fill="#A90000" text-anchor="middle" font-weight="normal">13</text>
+<text x="838" y="798" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="12" fill="#006464" text-anchor="start" font-weight="normal">GPIO13</text>
+<polyline points="790,794 695,794" fill="none" stroke="#009600" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="700" y="789" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#0F0F0F" text-anchor="start" font-weight="normal">KP_R1</text>
+<polyline points="790,846 830,846" fill="none" stroke="#840000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="812" y="842" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="10" fill="#A90000" text-anchor="middle" font-weight="normal">14</text>
+<text x="838" y="850" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="12" fill="#006464" text-anchor="start" font-weight="normal">GND</text>
+<polyline points="790,846 765,846" fill="none" stroke="#009600" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(765,846) rotate(270)">
+<polyline points="0,0 0,-14 -12,-14 0,-28 12,-14 0,-14" fill="none" stroke="#840000" stroke-width="1.8" stroke-linejoin="round"/>
+</g>
+<text x="727" y="851" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#006464" text-anchor="end" font-weight="normal">GND</text>
+<polyline points="790,898 830,898" fill="none" stroke="#840000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="812" y="894" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="10" fill="#A90000" text-anchor="middle" font-weight="normal">15</text>
+<text x="838" y="902" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="12" fill="#006464" text-anchor="start" font-weight="normal">VIN</text>
+<polyline points="790,898 765,898" fill="none" stroke="#009600" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(765,898) rotate(270)">
+<polyline points="0,0 0,-22" fill="none" stroke="#840000" stroke-width="1.8"/>
+<polyline points="-8,-14 0,-24 8,-14" fill="none" stroke="#840000" stroke-width="1.8" stroke-linejoin="round"/>
+</g>
+<text x="733" y="903" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#006464" text-anchor="end" font-weight="normal">+5V</text>
+<polyline points="1030,170 1070,170" fill="none" stroke="#840000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1048" y="166" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="10" fill="#A90000" text-anchor="middle" font-weight="normal">16</text>
+<text x="1022" y="174" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="12" fill="#006464" text-anchor="end" font-weight="normal">GPIO23</text>
+<polyline points="1070,170 1165,170" fill="none" stroke="#009600" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1075" y="165" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#0F0F0F" text-anchor="start" font-weight="normal">LED_R_IO</text>
+<polyline points="1030,222 1070,222" fill="none" stroke="#840000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1048" y="218" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="10" fill="#A90000" text-anchor="middle" font-weight="normal">17</text>
+<text x="1022" y="226" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="12" fill="#006464" text-anchor="end" font-weight="normal">GPIO22</text>
+<polyline points="1070,222 1165,222" fill="none" stroke="#009600" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1075" y="217" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#0F0F0F" text-anchor="start" font-weight="normal">OLED_SCK</text>
+<polyline points="1030,274 1070,274" fill="none" stroke="#840000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1048" y="270" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="10" fill="#A90000" text-anchor="middle" font-weight="normal">18</text>
+<text x="1022" y="278" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="12" fill="#006464" text-anchor="end" font-weight="normal">TX0</text>
+<polyline points="1063,267 1077,281" fill="none" stroke="#0000C2" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1063,281 1077,267" fill="none" stroke="#0000C2" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1030,326 1070,326" fill="none" stroke="#840000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1048" y="322" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="10" fill="#A90000" text-anchor="middle" font-weight="normal">19</text>
+<text x="1022" y="330" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="12" fill="#006464" text-anchor="end" font-weight="normal">RX0</text>
+<polyline points="1063,319 1077,333" fill="none" stroke="#0000C2" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1063,333 1077,319" fill="none" stroke="#0000C2" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1030,378 1070,378" fill="none" stroke="#840000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1048" y="374" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="10" fill="#A90000" text-anchor="middle" font-weight="normal">20</text>
+<text x="1022" y="382" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="12" fill="#006464" text-anchor="end" font-weight="normal">GPIO21</text>
+<polyline points="1070,378 1165,378" fill="none" stroke="#009600" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1075" y="373" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#0F0F0F" text-anchor="start" font-weight="normal">OLED_SDA</text>
+<polyline points="1030,430 1070,430" fill="none" stroke="#840000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1048" y="426" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="10" fill="#A90000" text-anchor="middle" font-weight="normal">21</text>
+<text x="1022" y="434" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="12" fill="#006464" text-anchor="end" font-weight="normal">GPIO19</text>
+<polyline points="1070,430 1165,430" fill="none" stroke="#009600" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1075" y="425" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#0F0F0F" text-anchor="start" font-weight="normal">LED_G_IO</text>
+<polyline points="1030,482 1070,482" fill="none" stroke="#840000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1048" y="478" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="10" fill="#A90000" text-anchor="middle" font-weight="normal">22</text>
+<text x="1022" y="486" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="12" fill="#006464" text-anchor="end" font-weight="normal">GPIO18</text>
+<polyline points="1070,482 1165,482" fill="none" stroke="#009600" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1075" y="477" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#0F0F0F" text-anchor="start" font-weight="normal">BUZZER</text>
+<polyline points="1030,534 1070,534" fill="none" stroke="#840000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1048" y="530" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="10" fill="#A90000" text-anchor="middle" font-weight="normal">23</text>
+<text x="1022" y="538" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="12" fill="#006464" text-anchor="end" font-weight="normal">GPIO5</text>
+<polyline points="1063,527 1077,541" fill="none" stroke="#0000C2" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1063,541 1077,527" fill="none" stroke="#0000C2" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1030,586 1070,586" fill="none" stroke="#840000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1048" y="582" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="10" fill="#A90000" text-anchor="middle" font-weight="normal">24</text>
+<text x="1022" y="590" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="12" fill="#006464" text-anchor="end" font-weight="normal">GPIO17/TX2</text>
+<polyline points="1063,579 1077,593" fill="none" stroke="#0000C2" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1063,593 1077,579" fill="none" stroke="#0000C2" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1030,638 1070,638" fill="none" stroke="#840000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1048" y="634" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="10" fill="#A90000" text-anchor="middle" font-weight="normal">25</text>
+<text x="1022" y="642" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="12" fill="#006464" text-anchor="end" font-weight="normal">GPIO16/RX2</text>
+<polyline points="1070,638 1165,638" fill="none" stroke="#009600" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1075" y="633" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#0F0F0F" text-anchor="start" font-weight="normal">KP_C4</text>
+<polyline points="1030,690 1070,690" fill="none" stroke="#840000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1048" y="686" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="10" fill="#A90000" text-anchor="middle" font-weight="normal">26</text>
+<text x="1022" y="694" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="12" fill="#006464" text-anchor="end" font-weight="normal">GPIO4</text>
+<polyline points="1070,690 1165,690" fill="none" stroke="#009600" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1075" y="685" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#0F0F0F" text-anchor="start" font-weight="normal">GATE_IO</text>
+<polyline points="1030,742 1070,742" fill="none" stroke="#840000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1048" y="738" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="10" fill="#A90000" text-anchor="middle" font-weight="normal">27</text>
+<text x="1022" y="746" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="12" fill="#006464" text-anchor="end" font-weight="normal">GPIO2</text>
+<polyline points="1063,735 1077,749" fill="none" stroke="#0000C2" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1063,749 1077,735" fill="none" stroke="#0000C2" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1030,794 1070,794" fill="none" stroke="#840000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1048" y="790" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="10" fill="#A90000" text-anchor="middle" font-weight="normal">28</text>
+<text x="1022" y="798" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="12" fill="#006464" text-anchor="end" font-weight="normal">GPIO15</text>
+<polyline points="1063,787 1077,801" fill="none" stroke="#0000C2" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1063,801 1077,787" fill="none" stroke="#0000C2" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1030,846 1070,846" fill="none" stroke="#840000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1048" y="842" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="10" fill="#A90000" text-anchor="middle" font-weight="normal">29</text>
+<text x="1022" y="850" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="12" fill="#006464" text-anchor="end" font-weight="normal">GND</text>
+<polyline points="1070,846 1095,846" fill="none" stroke="#009600" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(1095,846) rotate(90)">
+<polyline points="0,0 0,-14 -12,-14 0,-28 12,-14 0,-14" fill="none" stroke="#840000" stroke-width="1.8" stroke-linejoin="round"/>
+</g>
+<text x="1133" y="851" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#006464" text-anchor="start" font-weight="normal">GND</text>
+<polyline points="1030,898 1070,898" fill="none" stroke="#840000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1048" y="894" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="10" fill="#A90000" text-anchor="middle" font-weight="normal">30</text>
+<text x="1022" y="902" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="12" fill="#006464" text-anchor="end" font-weight="normal">3V3</text>
+<polyline points="1070,898 1095,898" fill="none" stroke="#009600" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(1095,898) rotate(90)">
+<polyline points="0,0 0,-22" fill="none" stroke="#840000" stroke-width="1.8"/>
+<polyline points="-8,-14 0,-24 8,-14" fill="none" stroke="#840000" stroke-width="1.8" stroke-linejoin="round"/>
+</g>
+<text x="1127" y="903" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#006464" text-anchor="start" font-weight="normal">+3V3</text>
+<rect x="1560" y="115.0" width="22" height="200.0" fill="#FFFFC2" stroke="#840000" stroke-width="1.8"/>
+<rect x="1560" y="138" width="9" height="4" fill="#840000"/>
+<polyline points="1532,140 1560,140" fill="none" stroke="#840000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1538" y="136" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="10" fill="#A90000" text-anchor="start" font-weight="normal">1</text>
+<text x="1590" y="144" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="11" fill="#006464" text-anchor="start" font-weight="normal">LED_R</text>
+<rect x="1560" y="188" width="9" height="4" fill="#840000"/>
+<polyline points="1532,190 1560,190" fill="none" stroke="#840000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1538" y="186" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="10" fill="#A90000" text-anchor="start" font-weight="normal">2</text>
+<text x="1590" y="194" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="11" fill="#006464" text-anchor="start" font-weight="normal">LED_G</text>
+<rect x="1560" y="238" width="9" height="4" fill="#840000"/>
+<polyline points="1532,240 1560,240" fill="none" stroke="#840000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1538" y="236" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="10" fill="#A90000" text-anchor="start" font-weight="normal">3</text>
+<text x="1590" y="244" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="11" fill="#006464" text-anchor="start" font-weight="normal">BUZ+</text>
+<rect x="1560" y="288" width="9" height="4" fill="#840000"/>
+<polyline points="1532,290 1560,290" fill="none" stroke="#840000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1538" y="286" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="10" fill="#A90000" text-anchor="start" font-weight="normal">4</text>
+<text x="1590" y="294" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="11" fill="#006464" text-anchor="start" font-weight="normal">GND</text>
+<text x="1571" y="105.0" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#006464" text-anchor="middle" font-weight="normal">J6</text>
+<text x="1571" y="335.0" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#006464" text-anchor="middle" font-weight="normal">Front panel</text>
+<polyline points="1230,140 1300,140" fill="none" stroke="#009600" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1232" y="135" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#0F0F0F" text-anchor="start" font-weight="normal">LED_R_IO</text>
+<polyline points="1300,140 1315,140" fill="none" stroke="#009600" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1345,140 1360,140" fill="none" stroke="#009600" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1315" y="133" width="30" height="14" fill="none" stroke="#840000" stroke-width="1.8"/>
+<text x="1330.0" y="126" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#006464" text-anchor="middle" font-weight="normal">R1</text>
+<text x="1330.0" y="166" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#006464" text-anchor="middle" font-weight="normal">220</text>
+<polyline points="1360,140 1532,140" fill="none" stroke="#009600" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1420" y="135" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#0F0F0F" text-anchor="start" font-weight="normal">LED_R</text>
+<polyline points="1230,190 1300,190" fill="none" stroke="#009600" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1232" y="185" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#0F0F0F" text-anchor="start" font-weight="normal">LED_G_IO</text>
+<polyline points="1300,190 1315,190" fill="none" stroke="#009600" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1345,190 1360,190" fill="none" stroke="#009600" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1315" y="183" width="30" height="14" fill="none" stroke="#840000" stroke-width="1.8"/>
+<text x="1330.0" y="176" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#006464" text-anchor="middle" font-weight="normal">R2</text>
+<text x="1330.0" y="216" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#006464" text-anchor="middle" font-weight="normal">220</text>
+<polyline points="1360,190 1532,190" fill="none" stroke="#009600" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1420" y="185" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#0F0F0F" text-anchor="start" font-weight="normal">LED_G</text>
+<polyline points="1230,240 1532,240" fill="none" stroke="#009600" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1232" y="235" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#0F0F0F" text-anchor="start" font-weight="normal">BUZZER</text>
+<polyline points="1532,290 1495,290" fill="none" stroke="#009600" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(1495,290) rotate(180)">
+<polyline points="0,0 0,-14 -12,-14 0,-28 12,-14 0,-14" fill="none" stroke="#840000" stroke-width="1.8" stroke-linejoin="round"/>
+</g>
+<text x="1495" y="336" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#006464" text-anchor="middle" font-weight="normal">GND</text>
+<text x="1205" y="352" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="12" fill="#0000C2" text-anchor="start" font-weight="normal">J6 goes to the front panel: red and green LED anodes,</text>
+<text x="1205" y="369" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="12" fill="#0000C2" text-anchor="start" font-weight="normal">passive buzzer (+), and the common ground.</text>
+<polyline points="1230,640 1270,640" fill="none" stroke="#009600" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1232" y="635" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#0F0F0F" text-anchor="start" font-weight="normal">GATE_IO</text>
+<polyline points="1270,640 1285,640" fill="none" stroke="#009600" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1315,640 1330,640" fill="none" stroke="#009600" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1285" y="633" width="30" height="14" fill="none" stroke="#840000" stroke-width="1.8"/>
+<text x="1300.0" y="626" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#006464" text-anchor="middle" font-weight="normal">R3</text>
+<text x="1300.0" y="666" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#006464" text-anchor="middle" font-weight="normal">220</text>
+<polyline points="1330,640 1440,640" fill="none" stroke="#009600" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1380" cy="640" r="4.5" fill="#009600"/>
+<text x="1388" y="635" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#0F0F0F" text-anchor="start" font-weight="normal">GATE</text>
+<polyline points="1380,640 1380,655" fill="none" stroke="#009600" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1380,695 1380,710" fill="none" stroke="#009600" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1373" y="655" width="14" height="40" fill="none" stroke="#840000" stroke-width="1.8"/>
+<text x="1394" y="673.0" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#006464" text-anchor="start" font-weight="normal">R4</text>
+<text x="1394" y="689.0" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#006464" text-anchor="start" font-weight="normal">10k</text>
+<g transform="translate(1380,710) rotate(180)">
+<polyline points="0,0 0,-14 -12,-14 0,-28 12,-14 0,-14" fill="none" stroke="#840000" stroke-width="1.8" stroke-linejoin="round"/>
+</g>
+<text x="1380" y="756" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#006464" text-anchor="middle" font-weight="normal">GND</text>
+<circle cx="1475" cy="640" r="27" fill="none" stroke="#840000" stroke-width="1.8"/>
+<polyline points="1440,640 1459,640" fill="none" stroke="#009600" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1459,640 1459,654" fill="none" stroke="#840000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1459,626 1459,654" fill="none" stroke="#840000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1465,623 1465,633" fill="none" stroke="#840000" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1465,635 1465,645" fill="none" stroke="#840000" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1465,647 1465,657" fill="none" stroke="#840000" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1465,628 1480,628 1480,613" fill="none" stroke="#840000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1465,652 1480,652 1480,667" fill="none" stroke="#840000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1465,640 1480,640 1480,652" fill="none" stroke="#840000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="1466,640 1474,636 1474,644" fill="#840000"/>
+<polyline points="1480,613 1480,600" fill="none" stroke="#009600" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1480,667 1480,680" fill="none" stroke="#009600" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1509" y="636" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#006464" text-anchor="start" font-weight="normal">Q1</text>
+<text x="1509" y="652" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#006464" text-anchor="start" font-weight="normal">IRLZ44N</text>
+<text x="1486" y="608" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="10" fill="#A90000" text-anchor="start" font-weight="normal">D</text>
+<text x="1486" y="680" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="10" fill="#A90000" text-anchor="start" font-weight="normal">S</text>
+<text x="1442" y="634" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="10" fill="#A90000" text-anchor="start" font-weight="normal">G</text>
+<polyline points="1480,680 1480,710" fill="none" stroke="#009600" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(1480,710) rotate(180)">
+<polyline points="0,0 0,-14 -12,-14 0,-28 12,-14 0,-14" fill="none" stroke="#840000" stroke-width="1.8" stroke-linejoin="round"/>
+</g>
+<text x="1480" y="756" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#006464" text-anchor="middle" font-weight="normal">GND</text>
+<polyline points="1480,600 1480,540" fill="none" stroke="#009600" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1480" cy="540" r="4.5" fill="#009600"/>
+<rect x="1615" y="525.0" width="22" height="60.0" fill="#FFFFC2" stroke="#840000" stroke-width="1.8"/>
+<rect x="1615" y="538" width="9" height="4" fill="#840000"/>
+<polyline points="1587,540 1615,540" fill="none" stroke="#840000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1593" y="536" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="10" fill="#A90000" text-anchor="start" font-weight="normal">1</text>
+<text x="1645" y="544" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="11" fill="#006464" text-anchor="start" font-weight="normal">SOL-</text>
+<rect x="1615" y="568" width="9" height="4" fill="#840000"/>
+<polyline points="1587,570 1615,570" fill="none" stroke="#840000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1593" y="566" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="10" fill="#A90000" text-anchor="start" font-weight="normal">2</text>
+<text x="1645" y="574" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="11" fill="#006464" text-anchor="start" font-weight="normal">+9V</text>
+<text x="1626" y="515.0" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#006464" text-anchor="middle" font-weight="normal">J5</text>
+<text x="1626" y="605.0" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#006464" text-anchor="middle" font-weight="normal">Solenoid 9V</text>
+<polyline points="1480,540 1587,540" fill="none" stroke="#009600" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1560" cy="540" r="4.5" fill="#009600"/>
+<text x="1500" y="535" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#0F0F0F" text-anchor="start" font-weight="normal">SOL-</text>
+<polyline points="1560,455 1560,482.5" fill="none" stroke="#009600" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1560,512.5 1560,540" fill="none" stroke="#009600" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="1549,512.5 1571,512.5 1560,482.5" fill="none" stroke="#840000" stroke-width="1.8" stroke-linejoin="round"/>
+<polyline points="1549,482.5 1571,482.5" fill="none" stroke="#840000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1542" y="494.5" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#006464" text-anchor="end" font-weight="normal">D1</text>
+<text x="1542" y="510.5" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#006464" text-anchor="end" font-weight="normal">1N4007</text>
+<g transform="translate(1560,455) rotate(0)">
+<polyline points="0,0 0,-22" fill="none" stroke="#840000" stroke-width="1.8"/>
+<polyline points="-8,-14 0,-24 8,-14" fill="none" stroke="#840000" stroke-width="1.8" stroke-linejoin="round"/>
+</g>
+<text x="1560" y="421" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#006464" text-anchor="middle" font-weight="normal">+9V</text>
+<polyline points="1587,570 1565,570" fill="none" stroke="#009600" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(1565,570) rotate(270)">
+<polyline points="0,0 0,-22" fill="none" stroke="#840000" stroke-width="1.8"/>
+<polyline points="-8,-14 0,-24 8,-14" fill="none" stroke="#840000" stroke-width="1.8" stroke-linejoin="round"/>
+</g>
+<text x="1533" y="575" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#006464" text-anchor="end" font-weight="normal">+9V</text>
+<text x="1205" y="790" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="12" fill="#0000C2" text-anchor="start" font-weight="normal">Solenoid coil about 12.6 ohm, about 0.7 A at 9 V.</text>
+<text x="1205" y="807" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="12" fill="#0000C2" text-anchor="start" font-weight="normal">Firmware: full power for 300 ms, then about 40 % PWM hold.</text>
+<text x="1205" y="824" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="12" fill="#0000C2" text-anchor="start" font-weight="normal">D1 is the flyback diode (1N5822 also fits).</text>
+<rect x="1114" y="1080" width="600" height="120" fill="none" stroke="#840000" stroke-width="1.5"/>
+<polyline points="1114,1110 1714,1110" fill="none" stroke="#840000" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1114,1140 1714,1140" fill="none" stroke="#840000" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1114,1170 1714,1170" fill="none" stroke="#840000" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1414,1170 1414,1200" fill="none" stroke="#840000" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1122" y="1101" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#840000" text-anchor="start" font-weight="normal">University of Peradeniya  |  EE 356 course project</text>
+<text x="1122" y="1132" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="15" fill="#840000" text-anchor="start" font-weight="bold">Title: RollKey - Rolling Code Smart Lock (ESP32)</text>
+<text x="1122" y="1161" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#840000" text-anchor="start" font-weight="normal">Size: A4</text>
+<text x="1274" y="1161" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#840000" text-anchor="start" font-weight="normal">Date: 2026-12-19</text>
+<text x="1534" y="1161" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#840000" text-anchor="start" font-weight="normal">Rev: 2.1</text>
+<text x="1122" y="1191" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#840000" text-anchor="start" font-weight="normal">Sheet: 1/1</text>
+<text x="1422" y="1191" font-family="DejaVu Sans Condensed, DejaVu Sans, sans-serif" font-size="13" fill="#840000" text-anchor="start" font-weight="normal">Board: ESP32 carrier PCB (J1-J6)</text>
+</svg>

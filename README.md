@@ -156,8 +156,8 @@ Package `com.rollkey.rollinglock`, Kotlin + Jetpack Compose. Details: [app/andro
 ### Schematic
 
 <p align="center">
-  <img src="hardware/schematics/rolling_lock_final_schematic_25V.png" alt="Circuit schematic" width="800"><br>
-  <em>Full circuit: power, ESP32, OLED, keypad, indicators and solenoid driver.</em>
+  <a href="hardware/schematics/rollkey_schematic.svg"><img src="hardware/schematics/rollkey_schematic.png" alt="Circuit schematic" width="900"></a><br>
+  <em>Full circuit with the same reference designators as the PCB (U1, Q1, J1–J6). Click for the full-size SVG.</em>
 </p>
 
 ### PCB (KiCad 7)
