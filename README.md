@@ -22,7 +22,7 @@ A keypad lock whose access code changes after every use. The **ESP32** lock show
 
 <p align="center">
   <a href="https://youtu.be/1RsYcUN0gyE">
-    <img src="docs/images/demo_thumbnail.PNG" alt="RollKey demo video – click to play" width="600">
+    <img src="docs/images/RollKey thumbnail.png" alt="RollKey demo video – click to play" width="600">
   </a><br>
   <em>Click to watch the demo on YouTube</em>
 </p>
