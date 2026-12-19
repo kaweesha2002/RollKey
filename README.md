@@ -21,8 +21,8 @@ A keypad lock whose access code changes after every use. The **ESP32** lock show
 ### 🎬 Demo
 
 <p align="center">
-  <a href="https://youtu.be/VIDEO_ID">
-    <img src="docs/images/demo_thumbnail.jpg" alt="RollKey demo video – click to play" width="600">
+  <a href="https://youtu.be/1RsYcUN0gyE">
+    <img src="docs/images/demo_thumbnail.PNG" alt="RollKey demo video – click to play" width="600">
   </a><br>
   <em>Click to watch the demo on YouTube</em>
 </p>
